@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: "The Case of a Risk Averse and a Risk Neutral Investment Planner: Generation Expansion for a New Island under Uncertain Demand"
+authors:
+  - family-names: Kumar
+    given-names: Rajat
+    affiliation: "Brandenburg University of Technology Cottbus-Senftenberg"
+repository-code: "https://github.com/errajat060/risk-averse-investment-planner-gams"
+license: MIT
+keywords:
+  - GAMS
+  - stochastic programming
+  - CVaR
+  - generation expansion planning
+  - energy system modelling
