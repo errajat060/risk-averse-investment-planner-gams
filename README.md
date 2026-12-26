@@ -26,6 +26,60 @@ Which power plants should a new island build when nobody knows the future demand
 - Both planners build 1400 MW. The mix of plants changes, not the total capacity.
 - Planning with scenarios instead of the average demand is worth 875.4 M EUR/a (VSS). Perfect information would be worth 25.8 M EUR/a (EVPI).
 
+## Every parameter explained
+
+**Power plants**
+
+| Name | Meaning | Unit | Base (hard coal) | Mid (CCGT) | Peak (OCGT) |
+|---|---|---|---:|---:|---:|
+| `capex` | Cost of building the plant, paid once | EUR/kW | 1300 | 800 | 400 |
+| `fom` | Fixed cost per year, also when the plant stands still | EUR/kW and year | 25 | 20 | 15 |
+| `vom` | Operating cost per unit of electricity | EUR/MWh | 6 | 4 | 3 |
+| `eff` | Efficiency: share of the fuel heat that becomes electricity | - | 0.462 | 0.605 | 0.392 |
+| `life` | Lifetime | years | 40 | 30 | 30 |
+| `fuel` | Fuel price per unit of heat | EUR/MWh thermal | 8.4 | 21.6 | 21.6 |
+| `ef` | CO2 released per unit of heat | t/MWh thermal | 0.3406 | 0.202 | 0.202 |
+
+**Calculated from these values**
+
+| Name | Meaning | Unit | Base | Mid | Peak |
+|---|---|---|---:|---:|---:|
+| `annf` | Annuity factor: turns the building cost into equal yearly payments | 1/year | 0.0930 | 0.0973 | 0.0973 |
+| `ic` | Cost of owning 1 MW for one year | EUR/MW and year | 145 847 | 97 869 | 53 935 |
+| `vc` | Cost of 1 MWh of electricity | EUR/MWh | 38.9 | 46.4 | 68.4 |
+
+A base plant is expensive to own and cheap to run. A peak plant is the opposite. This is why the mix matters.
+
+**General values**
+
+| Name | Meaning | Value |
+|---|---|---:|
+| `rate` | Interest rate | 9 % |
+| `co2` | CO2 price | 20 EUR/t |
+| `voll` | Value of lost load: cost of 1 MWh that cannot be supplied | 12 240 EUR/MWh |
+| `lambda` | Weight of the risk: 0 = only expected cost, 1 = only the worst cases | 0 to 1 |
+| `alpha` | Which cases count as worst: 0.9 = the worst 10 % | 0.8, 0.9, 0.95 |
+
+**Demand**
+
+| Scenario | VeryLow | Low | Medium | High | VeryHigh |
+|---|---:|---:|---:|---:|---:|
+| Probability | 0.1 | 0.2 | 0.4 | 0.2 | 0.1 |
+| Peak demand [MW] | 700 | 850 | 1000 | 1150 | 1400 |
+
+One year is split into six load blocks. In each block the demand is a fixed share of the peak:
+
+| Block | t1 | t2 | t3 | t4 | t5 | t6 |
+|---|---:|---:|---:|---:|---:|---:|
+| Hours | 200 | 800 | 1800 | 2500 | 2460 | 1000 |
+| Share of the peak | 1.00 | 0.93 | 0.83 | 0.72 | 0.61 | 0.49 |
+
+## Words used here
+
+- **CVaR:** the average cost of the worst cases. With `alpha` = 0.9 these are the worst 10 %.
+- **VSS:** what it saves to plan with all scenarios instead of only the average demand.
+- **EVPI:** what it would be worth to know the future demand in advance.
+
 ## Files
 
 | File | Content |
