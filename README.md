@@ -16,7 +16,7 @@ Which power plants should a new island build when nobody knows the future demand
 - **Author:** Rajat Kumar, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
 - **Course:** Energy Systems Modelling (Prof. Dr. Felix Müsgens), winter semester 2026/27
 - **Status:** course project, presentation on 18 January 2027, not graded yet
-- **Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
+- **Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [Website](https://errajat060.github.io/energy-modelling-projects/) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
 
 **Skills shown here:** two-stage stochastic programming, risk aversion with CVaR, the value of information (EVPI, VSS), power plant investment planning, GAMS with CPLEX, Excel input.
 
