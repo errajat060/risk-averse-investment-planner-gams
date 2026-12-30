@@ -2,7 +2,6 @@
 
 [![Tests](https://github.com/errajat060/risk-averse-investment-planner-gams/actions/workflows/smoke-checks.yml/badge.svg)](https://github.com/errajat060/risk-averse-investment-planner-gams/actions/workflows/smoke-checks.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
-[![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
 [![Report](https://img.shields.io/badge/report-PDF-b31b1b)](Rajat_Kumar_ESM_Project_Report_and_GAMS_Code.pdf)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
