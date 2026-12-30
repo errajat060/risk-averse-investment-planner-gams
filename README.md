@@ -132,6 +132,12 @@ DIW Data Documentation 68 (costs, efficiencies, fuel and CO2 prices, in 2010 pri
 
 This is a small model: one node, three technologies, one representative year, and only the demand is uncertain. The results show the mechanism, not exact numbers for a real power system.
 
+## How to cite
+
+R. Kumar, "The Case of a Risk Averse and a Risk Neutral Investment Planner: Generation Expansion for a New Island under Uncertain Demand," 2026. [Online]. Available: https://github.com/errajat060/risk-averse-investment-planner-gams
+
+Author: Rajat Kumar, ORCID [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). You can also use the **Cite this repository** button on the right of the GitHub page.
+
 ## License
 
 The code is under the MIT License. The paper text and figures are not covered by it.
