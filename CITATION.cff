@@ -5,6 +5,7 @@ title: "The Case of a Risk Averse and a Risk Neutral Investment Planner: Generat
 authors:
   - family-names: Kumar
     given-names: Rajat
+    orcid: "https://orcid.org/0009-0009-8115-8099"
     affiliation: "Brandenburg University of Technology Cottbus-Senftenberg"
 repository-code: "https://github.com/errajat060/risk-averse-investment-planner-gams"
 license: MIT

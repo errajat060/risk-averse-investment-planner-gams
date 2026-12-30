@@ -1,11 +1,23 @@
 # Risk averse and risk neutral investment planner (GAMS)
 
+[![Tests](https://github.com/errajat060/risk-averse-investment-planner-gams/actions/workflows/smoke-checks.yml/badge.svg)](https://github.com/errajat060/risk-averse-investment-planner-gams/actions/workflows/smoke-checks.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
+[![Report](https://img.shields.io/badge/report-PDF-b31b1b)](Rajat_Kumar_ESM_Project_Report_and_GAMS_Code.pdf)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
+[![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+
+[![GAMS](https://img.shields.io/badge/GAMS-1f4e79)](Risk_Averse_Investment_Planner.gms)
+[![Solver: CPLEX](https://img.shields.io/badge/solver-CPLEX-052FAD)](Risk_Averse_Investment_Planner.gms)
+[![Excel input](https://img.shields.io/badge/Excel-217346)](Topic3_Input.xlsx)
+[![Method: stochastic LP with CVaR](https://img.shields.io/badge/method-stochastic%20LP%20%2B%20CVaR-6b7280)](Risk_Averse_Investment_Planner.gms)
+
 Which power plants should a new island build when nobody knows the future demand? This project compares a planner who only looks at the expected cost with a planner who also wants to avoid the worst case.
 
 - **Author:** Rajat Kumar, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
 - **Course:** Energy Systems Modelling (Prof. Dr. Felix Müsgens), winter semester 2026/27
 - **Status:** course project, presentation on 18 January 2027, not graded yet
-- **Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88)
+- **Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
 
 ## The model
 
@@ -98,7 +110,24 @@ One year is split into six load blocks. In each block the demand is a fixed shar
 
 ## Data sources
 
-DIW Data Documentation 68 (costs, efficiencies, fuel and CO2 prices, in 2010 prices), IPCC 2006 Guidelines (emission factors), ENTSO-E Statistical Factsheet 2023 (load), ACER 2026 (value of lost load). The full references are in the paper.
+DIW Data Documentation 68 (costs, efficiencies, fuel and CO2 prices, in 2010 prices), IPCC 2006 Guidelines (emission factors), ENTSO-E Statistical Factsheet 2023 (load), ACER 2026 (value of lost load). The full list is under [References](#references).
+
+## References
+
+**Method**
+
+- R. T. Rockafellar and S. Uryasev, "Optimization of conditional value-at-risk," *Journal of Risk*, vol. 2, no. 3, pp. 21–41, 2000. [Journal page](https://www.risk.net/node/2161159), [author's copy](https://sites.math.washington.edu/~rtr/papers/rtr179-CVaR1.pdf)
+- J. R. Birge and F. Louveaux, *Introduction to Stochastic Programming*, 2nd ed., Springer, 2011 (EVPI and VSS). https://doi.org/10.1007/978-1-4614-0237-4
+- F. D. Munoz, A. H. van der Weijde, B. F. Hobbs, and J.-P. Watson, "Does risk aversion affect transmission and generation planning? A Western North America case study," *Energy Economics*, vol. 64, pp. 213–225, 2017. https://doi.org/10.1016/j.eneco.2017.03.025
+- I. Riepin, T. Möbius, and F. Müsgens, "Modelling uncertainty in coupled electricity and gas systems – is it worth the effort?," *Applied Energy*, vol. 285, Art. no. 116363, 2021. https://doi.org/10.1016/j.apenergy.2020.116363
+- F. Müsgens, *Energy Systems Modelling*, lecture slides and tutorials, BTU Cottbus-Senftenberg, winter semester 2026/27.
+
+**Data**
+
+- A. Schröder, F. Kunz, J. Meiss, R. Mendelevitch, and C. von Hirschhausen, *Current and prospective costs of electricity generation until 2050*, DIW Data Documentation 68, 2013 (Tables 31, 33, 34, 35 and p. 80).
+- IPCC, *Guidelines for National Greenhouse Gas Inventories*, vol. 2, ch. 2, Table 2.2, 2006.
+- ENTSO-E, *Statistical Factsheet 2023*, 2024.
+- ACER, *Security of EU electricity supply 2026*, Annex p. 46, 2026.
 
 ## Limits
 
