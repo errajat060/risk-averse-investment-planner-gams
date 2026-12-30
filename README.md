@@ -4,7 +4,7 @@
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![Report](https://img.shields.io/badge/report-PDF-b31b1b)](Rajat_Kumar_ESM_Project_Report_and_GAMS_Code.pdf)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
-[![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+[![Portfolio](https://img.shields.io/badge/portfolio-14%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
 
 [![GAMS](https://img.shields.io/badge/GAMS-1f4e79)](Risk_Averse_Investment_Planner.gms)
 [![Solver: CPLEX](https://img.shields.io/badge/solver-CPLEX-052FAD)](Risk_Averse_Investment_Planner.gms)
@@ -17,6 +17,8 @@ Which power plants should a new island build when nobody knows the future demand
 - **Course:** Energy Systems Modelling (Prof. Dr. Felix Müsgens), winter semester 2026/27
 - **Status:** course project, presentation on 18 January 2027, not graded yet
 - **Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
+
+**Skills shown here:** two-stage stochastic programming, risk aversion with CVaR, the value of information (EVPI, VSS), power plant investment planning, GAMS with CPLEX, Excel input.
 
 ## The model
 
