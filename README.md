@@ -2,7 +2,7 @@
 
 <a href="https://errajat060.github.io/energy-modelling-projects/#watch-risk-averse-investment-planner-gams"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/risk-averse-investment-planner-gams.svg" width="560" alt="Moving drawing. Nobody knows which of five demands will come. A careful planner pays 3.2 % more on average (blue) than a neutral one (grey). In return the worst case costs 3.7 % less."></a>
 
-**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-risk-averse-investment-planner-gams)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-risk-averse-investment-planner-gams)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
 
 [![Tests](https://github.com/errajat060/risk-averse-investment-planner-gams/actions/workflows/smoke-checks.yml/badge.svg)](https://github.com/errajat060/risk-averse-investment-planner-gams/actions/workflows/smoke-checks.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
