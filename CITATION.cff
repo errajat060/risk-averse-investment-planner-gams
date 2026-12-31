@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0009-8115-8099"
     affiliation: "Brandenburg University of Technology Cottbus-Senftenberg"
 repository-code: "https://github.com/errajat060/risk-averse-investment-planner-gams"
+url: "https://errajat060.github.io/energy-modelling-projects/#risk-averse-investment-planner-gams"
 license: MIT
 keywords:
   - GAMS
