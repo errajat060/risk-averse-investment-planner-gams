@@ -130,13 +130,18 @@ DIW Data Documentation 68 (costs, efficiencies, fuel and CO2 prices, in 2010 pri
 **Data**
 
 - A. Schröder, F. Kunz, J. Meiss, R. Mendelevitch, and C. von Hirschhausen, *Current and prospective costs of electricity generation until 2050*, DIW Data Documentation 68, 2013 (Tables 31, 33, 34, 35 and p. 80).
-- IPCC, *Guidelines for National Greenhouse Gas Inventories*, vol. 2, ch. 2, Table 2.2, 2006.
-- ENTSO-E, *Statistical Factsheet 2023*, 2024.
-- ACER, *Security of EU electricity supply 2026*, Annex p. 46, 2026.
+- IPCC, *Guidelines for National Greenhouse Gas Inventories*, vol. 2, ch. 2, Table 2.2, 2006. [chapter as PDF](https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/2_Volume2/V2_2_Ch2_Stationary_Combustion.pdf)
+- ENTSO-E, *Statistical Factsheet 2023*, 2024. [ENTSO-E power statistics](https://www.entsoe.eu/data/power-stats/)
+- ACER, *Security of EU electricity supply 2026*, Annex p. 46, 2026. [ACER report](https://www.acer.europa.eu/sites/default/files/documents/Publications/ACER-2026-Monitoring-Report-Security-of-EU-electricity-supply.pdf)
 
 ## Limits
 
 This is a small model: one node, three technologies, one representative year, and only the demand is uncertain. The results show the mechanism, not exact numbers for a real power system.
+
+## Questions and thanks
+
+- **A question or a mistake?** [Open an issue](https://github.com/errajat060/risk-averse-investment-planner-gams/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
+- **Was it useful?** A star helps other people find it. If you use a number, a figure or code, please cite it: GitHub shows "Cite this repository" on the right.
 
 ## License
 
