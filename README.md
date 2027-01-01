@@ -8,7 +8,7 @@
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![Report](https://img.shields.io/badge/report-PDF-b31b1b)](Rajat_Kumar_ESM_Project_Report_and_GAMS_Code.pdf)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
-[![Portfolio](https://img.shields.io/badge/portfolio-14%20projects-1f5fa8)](https://errajat060.github.io/energy-modelling-projects/)
+[![Portfolio](https://errajat060.github.io/energy-modelling-projects/badge.svg)](https://errajat060.github.io/energy-modelling-projects/)
 
 [![GAMS](https://img.shields.io/badge/GAMS-1f4e79)](Risk_Averse_Investment_Planner.gms)
 [![Solver: CPLEX](https://img.shields.io/badge/solver-CPLEX-052FAD)](Risk_Averse_Investment_Planner.gms)
