@@ -141,6 +141,7 @@ This is a small model: one node, three technologies, one representative year, an
 <!-- related -->
 ## Related projects
 
+- [How often does a gas power plant run if it burns hydrogen?](https://github.com/errajat060/hydrogen-gas-turbine-dispatch)
 - [How large must a backup plant be for calm, dark weeks?](https://github.com/errajat060/backup-plant-wind-solar-battery)
 - [Wait for the hydrogen pipeline or build an own electrolyzer?](https://github.com/errajat060/hydrogen-pipeline-waiting-cost)
 - [Which power plants are built when CO2 gets a price?](https://github.com/errajat060/co2-price-investment-gams)
