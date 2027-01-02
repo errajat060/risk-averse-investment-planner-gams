@@ -141,7 +141,10 @@ This is a small model: one node, three technologies, one representative year, an
 <!-- related -->
 ## Related projects
 
+- [How large must a backup plant be for calm, dark weeks?](https://github.com/errajat060/backup-plant-wind-solar-battery)
+- [Wait for the hydrogen pipeline or build an own electrolyzer?](https://github.com/errajat060/hydrogen-pipeline-waiting-cost)
 - [Which power plants are built when CO2 gets a price?](https://github.com/errajat060/co2-price-investment-gams)
+- [How much heat of a town can come from cheap power?](https://github.com/errajat060/town-heat-from-cheap-power)
 - [What does a flexible electrolyzer save on the power market?](https://github.com/errajat060/electrolyzer-day-ahead-market-2025)
 - [All my projects](https://github.com/errajat060/energy-modelling-projects)
 <!-- /related -->
