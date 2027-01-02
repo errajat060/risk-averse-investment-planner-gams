@@ -138,6 +138,14 @@ DIW Data Documentation 68 (costs, efficiencies, fuel and CO2 prices, in 2010 pri
 
 This is a small model: one node, three technologies, one representative year, and only the demand is uncertain. The results show the mechanism, not exact numbers for a real power system.
 
+<!-- related -->
+## Related projects
+
+- [Which power plants are built when CO2 gets a price?](https://github.com/errajat060/co2-price-investment-gams)
+- [What does a flexible electrolyzer save on the power market?](https://github.com/errajat060/electrolyzer-day-ahead-market-2025)
+- [All my projects](https://github.com/errajat060/energy-modelling-projects)
+<!-- /related -->
+
 ## Questions and thanks
 
 - **A question or a mistake?** [Open an issue](https://github.com/errajat060/risk-averse-investment-planner-gams/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
